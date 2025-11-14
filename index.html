@@ -8,39 +8,116 @@
     body { font-family: system-ui, sans-serif; line-height: 1.6; max-width: 900px; margin: 40px auto; padding: 0 20px; color: #222; }
     h1, h2 { color: #444; }
     h1 { border-bottom: 2px solid #ccc; padding-bottom: 8px; }
+    .lang-switch { position: fixed; top: 20px; right: 20px; }
+    .lang-switch button {
+      padding: 8px 14px;
+      margin-left: 6px;
+      cursor: pointer;
+      background: #eee;
+      border: 1px solid #aaa;
+      border-radius: 6px;
+    }
+    .lang { display: none; }
+    .lang.active { display: block; }
   </style>
+
+  <script>
+    function switchLang(lang) {
+      document.querySelectorAll(".lang").forEach(el => el.classList.remove("active"));
+      document.getElementById(lang).classList.add("active");
+      document.documentElement.lang = lang === "ru" ? "ru" : "en";
+    }
+
+    window.onload = () => switchLang("ru");
+  </script>
 </head>
+
 <body>
+
+<div class="lang-switch">
+  <button onclick="switchLang('ru')">RU</button>
+  <button onclick="switchLang('en')">EN</button>
+</div>
+
+<!-- ======================= RUSSIAN VERSION ======================= -->
+<div id="ru" class="lang">
   <h1>Политика конфиденциальности — NUMERA - Painting by numbers</h1>
   <p><strong>Дата вступления в силу:</strong> 30 октября 2025 года</p>
 
   <h2>1. Общие положения</h2>
   <p>Настоящая Политика конфиденциальности описывает, как приложение <strong>NUMERA - Painting by numbers</strong> (далее — «Игра») использует и обрабатывает информацию. Мы уважаем вашу конфиденциальность и стремимся к прозрачности при работе с данными пользователей.</p>
 
-  <h2>2. Сбор данных</h2>
+  <h2>2. Контент, возрастные ограничения и Age Gate</h2>
+  <p>Игра содержит изображения разных тематик. Часть изображений может быть помечена как <strong>18+</strong> и предназначена только для совершеннолетних пользователей.</p>
+  <p>При первом запуске Игра запрашивает возраст пользователя через встроенный <strong>Age Gate</strong>. Указанный возраст сохраняется локально на устройстве и используется исключительно для фильтрации контента.</p>
+  <p>Если пользователь указывает возраст младше 18 лет, контент категории <strong>18+</strong> автоматически скрывается.</p>
+  <p>Игра не проверяет достоверность указанного возраста и не собирает персональные данные, связанные с идентификацией личности.</p>
+
+  <h2>3. Сбор данных</h2>
   <p>Игра <strong>не собирает, не хранит и не передает</strong> личные данные пользователей. Мы не запрашиваем имя, адрес электронной почты, номер телефона, фотографии, местоположение или доступ к каким-либо личным данным устройства.</p>
 
-  <h2>3. Автоматическая обработка данных</h2>
+  <h2>4. Автоматическая обработка данных</h2>
   <p>Игра использует встроенные сервисы Unity и Unity Ads, которые могут автоматически собирать анонимные технические данные: модель устройства, операционную систему, язык, страну, версию приложения, идентификатор рекламы (IDFA/GAID).</p>
   <p>Эти данные используются исключительно для показа рекламы и аналитики внутри платформы Unity в соответствии с <a href="https://unity.com/legal/privacy-policy" target="_blank">Политикой конфиденциальности Unity</a>.</p>
 
-  <h2>4. Реклама</h2>
-  <p>Игра может показывать видеорекламу с вознаграждением (Rewarded Ads). Рекламные сети могут использовать обезличенные данные устройства для подбора объявлений. Вы можете отключить персонализированную рекламу в настройках устройства Android или iOS.</p>
+  <h2>5. Реклама</h2>
+  <p>Игра может показывать интерстициальную и вознаграждаемую видеорекламу (Rewarded Ads). Рекламные сети используют обезличенные данные устройства для подбора объявлений.</p>
 
-  <h2>5. Хранение данных</h2>
-  <p>Все игровые данные (прогресс, монеты, настройки звука и т.д.) хранятся <strong>локально</strong> на вашем устройстве в виде файлов и значений <code>PlayerPrefs</code>. Эти данные не передаются разработчику и не покидают пределы устройства.</p>
+  <h2>6. Хранение данных</h2>
+  <p>Все игровые данные (прогресс, монеты, настройки, выбранный возраст и т.д.) хранятся <strong>локально</strong> на устройстве пользователя. Данные не передаются разработчику.</p>
 
-  <h2>6. Безопасность</h2>
-  <p>Поскольку игра не обрабатывает личные данные, риски утечки сведены к нулю. Все локальные файлы хранятся в системных каталогах приложения в рамках политики безопасности Android/iOS.</p>
+  <h2>7. Безопасность</h2>
+  <p>Так как Игра не обрабатывает личные данные, риски утечки сведены к нулю. Все локальные данные защищены системами Android/iOS.</p>
 
-  <h2>7. Изменения в политике</h2>
-  <p>Разработчик оставляет за собой право обновлять эту Политику. Все изменения будут опубликованы на этой странице с указанием новой даты вступления в силу.</p>
+  <h2>8. Изменения в политике</h2>
+  <p>Разработчик может обновлять эту Политику. Обновленная версия всегда будет доступна на этой странице.</p>
 
-  <h2>8. Контакты</h2>
-  <p>Если у вас есть вопросы, свяжитесь с нами:</p>
-  <p>📧 <a href="mailto:cerfgamesstudio@gmail.com">cerfgamesstudio@gmail.com</a></p>
+  <h2>9. Контакты</h2>
+  <p>📧 Email: <a href="mailto:cerfgamesstudio@gmail.com">cerfgamesstudio@gmail.com</a></p>
 
   <hr>
   <p style="font-size:0.9em;color:#666;">© 2025 Cerf Games Studio</p>
+</div>
+
+<!-- ======================= ENGLISH VERSION ======================= -->
+<div id="en" class="lang">
+  <h1>Privacy Policy — NUMERA - Painting by numbers</h1>
+  <p><strong>Effective Date:</strong> October 30, 2025</p>
+
+  <h2>1. General Information</h2>
+  <p>This Privacy Policy describes how the application <strong>NUMERA - Painting by numbers</strong> (the “Game”) collects and processes information. We respect your privacy and are committed to transparency regarding user data.</p>
+
+  <h2>2. Content Restrictions and Age Gate</h2>
+  <p>The Game contains various types of images. Some images may be marked as <strong>18+</strong> and are intended only for adult users.</p>
+  <p>Upon first launch, the Game asks the user to enter their age through a built-in <strong>Age Gate</strong>. The entered age is stored locally and used exclusively to filter accessible content.</p>
+  <p>If the user indicates an age under 18, all <strong>18+</strong> content is automatically hidden.</p>
+  <p>The Game does not verify the accuracy of the entered age and does not collect any personally identifiable information.</p>
+
+  <h2>3. Data Collection</h2>
+  <p>The Game <strong>does not collect, store, or transmit</strong> personal user data. We do not request names, email addresses, phone numbers, photos, location, or access to any personal device data.</p>
+
+  <h2>4. Automatic Data Processing</h2>
+  <p>The Game uses Unity and Unity Ads services, which may automatically collect anonymous technical data such as: device model, OS version, language, region, app version, and advertising identifier (IDFA/GAID).</p>
+  <p>This data is used solely for advertisement display and analytics, in accordance with the <a href="https://unity.com/legal/privacy-policy" target="_blank">Unity Privacy Policy</a>.</p>
+
+  <h2>5. Advertising</h2>
+  <p>The Game may display interstitial and rewarded video ads. Ad networks may use anonymized device data to serve relevant ads.</p>
+
+  <h2>6. Data Storage</h2>
+  <p>All Game data (progress, coins, settings, selected age, etc.) is stored <strong>locally</strong> on the user’s device. No data is transmitted to the developer.</p>
+
+  <h2>7. Security</h2>
+  <p>Since the Game does not process personal data, the risk of data leakage is minimized. All local files are protected by Android/iOS system security.</p>
+
+  <h2>8. Changes to This Policy</h2>
+  <p>The developer may update this Policy. Updated versions will be published on this page.</p>
+
+  <h2>9. Contact</h2>
+  <p>📧 Email: <a href="mailto:cerfgamesstudio@gmail.com">cerfgamesstudio@gmail.com</a></p>
+
+  <hr>
+  <p style="font-size:0.9em;color:#666;">© 2025 Cerf Games Studio</p>
+</div>
+
 </body>
 </html>
