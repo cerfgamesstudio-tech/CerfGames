@@ -27,7 +27,6 @@
       document.getElementById(lang).classList.add("active");
       document.documentElement.lang = lang === "ru" ? "ru" : "en";
     }
-
     window.onload = () => switchLang("ru");
   </script>
 </head>
@@ -45,32 +44,49 @@
   <p><strong>Дата вступления в силу:</strong> 30 октября 2025 года</p>
 
   <h2>1. Общие положения</h2>
-  <p>Настоящая Политика конфиденциальности описывает, как приложение <strong>NUMERA - Painting by numbers</strong> (далее — «Игра») использует и обрабатывает информацию. Мы уважаем вашу конфиденциальность и стремимся к прозрачности при работе с данными пользователей.</p>
+  <p>Настоящая Политика конфиденциальности описывает, как приложение <strong>NUMERA - Картины по номерам</strong> (далее — «Игра») использует и обрабатывает информацию. Мы уважаем вашу конфиденциальность и стремимся к прозрачности при работе с данными пользователей.</p>
 
   <h2>2. Контент, возрастные ограничения и Age Gate</h2>
   <p>Игра содержит изображения разных тематик. Часть изображений может быть помечена как <strong>18+</strong> и предназначена только для совершеннолетних пользователей.</p>
   <p>При первом запуске Игра запрашивает возраст пользователя через встроенный <strong>Age Gate</strong>. Указанный возраст сохраняется локально на устройстве и используется исключительно для фильтрации контента.</p>
   <p>Если пользователь указывает возраст младше 18 лет, контент категории <strong>18+</strong> автоматически скрывается.</p>
-  <p>Игра не проверяет достоверность указанного возраста и не собирает персональные данные, связанные с идентификацией личности.</p>
+  <p>Игра не проверяет достоверность указанного возраста и не собирает персональные данные, позволяющие установить личность пользователя.</p>
 
   <h2>3. Сбор данных</h2>
-  <p>Игра <strong>не собирает, не хранит и не передает</strong> личные данные пользователей. Мы не запрашиваем имя, адрес электронной почты, номер телефона, фотографии, местоположение или доступ к каким-либо личным данным устройства.</p>
+  <p>Игра <strong>не собирает, не хранит и не передает</strong> личные данные пользователей. Мы не запрашиваем имя, адрес электронной почты, номер телефона, фотографии, геолокацию или доступ к личной информации устройства.</p>
 
-  <h2>4. Автоматическая обработка данных</h2>
-  <p>Игра использует встроенные сервисы Unity и Unity Ads, которые могут автоматически собирать анонимные технические данные: модель устройства, операционную систему, язык, страну, версию приложения, идентификатор рекламы (IDFA/GAID).</p>
-  <p>Эти данные используются исключительно для показа рекламы и аналитики внутри платформы Unity в соответствии с <a href="https://unity.com/legal/privacy-policy" target="_blank">Политикой конфиденциальности Unity</a>.</p>
+  <h2>4. Автоматическая обработка технических данных</h2>
+  <p>Для показа рекламы Игра использует рекламный сервис <strong>Yandex Ads</strong>, а также поддерживает <strong>медиацию рекламных сетей</strong>, которая может включать дополнительные сторонние сети (например, Unity Ads, если она активирована).</p>
+
+  <p>Эти рекламные платформы могут автоматически обрабатывать обезличенные технические данные устройства, такие как:</p>
+
+  <ul>
+    <li>модель устройства;</li>
+    <li>операционная система и её версия;</li>
+    <li>язык и регион;</li>
+    <li>версия приложения;</li>
+    <li>рекламный идентификатор устройства (IDFA/GAID);</li>
+    <li>технические данные, необходимые для показа персонализированной или неперсонализированной рекламы.</li>
+  </ul>
+
+  <p>Обработка осуществляется в соответствии с политиками соответствующих сервисов:</p>
+  <ul>
+    <li><a href="https://yandex.com/legal/confidential/" target="_blank">Политика конфиденциальности Yandex</a></li>
+    <li><a href="https://unity.com/legal/privacy-policy" target="_blank">Политика конфиденциальности Unity</a> (если используется медиация Unity Ads)</li>
+  </ul>
 
   <h2>5. Реклама</h2>
-  <p>Игра может показывать интерстициальную и вознаграждаемую видеорекламу (Rewarded Ads). Рекламные сети используют обезличенные данные устройства для подбора объявлений.</p>
+  <p>Игра может показывать межстраничную и вознаграждаемую видеорекламу. Рекламные сети используют обезличенные технические данные для подбора наиболее подходящих объявлений.</p>
+  <p>Игра не управляет этими данными самостоятельно и не имеет доступа к персональной информации пользователя.</p>
 
   <h2>6. Хранение данных</h2>
   <p>Все игровые данные (прогресс, монеты, настройки, выбранный возраст и т.д.) хранятся <strong>локально</strong> на устройстве пользователя. Данные не передаются разработчику.</p>
 
   <h2>7. Безопасность</h2>
-  <p>Так как Игра не обрабатывает личные данные, риски утечки сведены к нулю. Все локальные данные защищены системами Android/iOS.</p>
+  <p>Так как Игра не обрабатывает личные данные, риски утечки сведены к минимуму. Локальные данные защищены механизмами безопасности Android/iOS.</p>
 
   <h2>8. Изменения в политике</h2>
-  <p>Разработчик может обновлять эту Политику. Обновленная версия всегда будет доступна на этой странице.</p>
+  <p>Разработчик может обновлять эту Политику конфиденциальности. Обновленная версия всегда будет доступна на этой странице.</p>
 
   <h2>9. Контакты</h2>
   <p>📧 Email: <a href="mailto:cerfgamesstudio@gmail.com">cerfgamesstudio@gmail.com</a></p>
@@ -85,32 +101,49 @@
   <p><strong>Effective Date:</strong> October 30, 2025</p>
 
   <h2>1. General Information</h2>
-  <p>This Privacy Policy describes how the application <strong>NUMERA - Painting by numbers</strong> (the “Game”) collects and processes information. We respect your privacy and are committed to transparency regarding user data.</p>
+  <p>This Privacy Policy describes how the application <strong>NUMERA - Painting by numbers</strong> (the “Game”) processes and uses information. We respect your privacy and are committed to transparency regarding user data.</p>
 
   <h2>2. Content Restrictions and Age Gate</h2>
-  <p>The Game contains various types of images. Some images may be marked as <strong>18+</strong> and are intended only for adult users.</p>
-  <p>Upon first launch, the Game asks the user to enter their age through a built-in <strong>Age Gate</strong>. The entered age is stored locally and used exclusively to filter accessible content.</p>
+  <p>The Game features various types of artwork, some of which may be labeled <strong>18+</strong> and intended only for adult users.</p>
+  <p>Upon first launch, the Game requests the user's age via a built-in <strong>Age Gate</strong>. The entered age is stored locally and used solely to filter accessible content.</p>
   <p>If the user indicates an age under 18, all <strong>18+</strong> content is automatically hidden.</p>
-  <p>The Game does not verify the accuracy of the entered age and does not collect any personally identifiable information.</p>
+  <p>The Game does not verify the accuracy of the provided age and does not collect personally identifiable information.</p>
 
   <h2>3. Data Collection</h2>
-  <p>The Game <strong>does not collect, store, or transmit</strong> personal user data. We do not request names, email addresses, phone numbers, photos, location, or access to any personal device data.</p>
+  <p>The Game <strong>does not collect, store, or transmit</strong> personal user data. We do not request names, email addresses, phone numbers, photos, location, or access to personal device information.</p>
 
-  <h2>4. Automatic Data Processing</h2>
-  <p>The Game uses Unity and Unity Ads services, which may automatically collect anonymous technical data such as: device model, OS version, language, region, app version, and advertising identifier (IDFA/GAID).</p>
-  <p>This data is used solely for advertisement display and analytics, in accordance with the <a href="https://unity.com/legal/privacy-policy" target="_blank">Unity Privacy Policy</a>.</p>
+  <h2>4. Automatic Technical Data Processing</h2>
+  <p>The Game uses the <strong>Yandex Ads</strong> advertising service and supports <strong>ad mediation</strong>, which may involve additional third-party ad networks (such as Unity Ads, if enabled by the mediation system).</p>
+
+  <p>These advertising platforms may automatically process anonymized technical data such as:</p>
+
+  <ul>
+    <li>device model;</li>
+    <li>OS version;</li>
+    <li>language and region;</li>
+    <li>app version;</li>
+    <li>advertising ID (IDFA/GAID);</li>
+    <li>technical data required for delivering ads.</li>
+  </ul>
+
+  <p>Processing is performed according to the respective privacy policies:</p>
+  <ul>
+    <li><a href="https://yandex.com/legal/confidential/" target="_blank">Yandex Privacy Policy</a></li>
+    <li><a href="https://unity.com/legal/privacy-policy" target="_blank">Unity Privacy Policy</a> (if Unity Ads is included in mediation)</li>
+  </ul>
 
   <h2>5. Advertising</h2>
-  <p>The Game may display interstitial and rewarded video ads. Ad networks may use anonymized device data to serve relevant ads.</p>
+  <p>The Game may display interstitial and rewarded ads. Ad networks use anonymized technical data to deliver relevant advertisements.</p>
+  <p>The Game does not access or store advertising data and does not identify users.</p>
 
   <h2>6. Data Storage</h2>
-  <p>All Game data (progress, coins, settings, selected age, etc.) is stored <strong>locally</strong> on the user’s device. No data is transmitted to the developer.</p>
+  <p>All Game data (progress, coins, settings, age selection, etc.) is stored <strong>locally</strong> on the user’s device. No data is transmitted to the developer.</p>
 
   <h2>7. Security</h2>
-  <p>Since the Game does not process personal data, the risk of data leakage is minimized. All local files are protected by Android/iOS system security.</p>
+  <p>Since the Game does not process personal data, the risk of data leakage is minimal. All locally stored game files are protected by Android/iOS security mechanisms.</p>
 
   <h2>8. Changes to This Policy</h2>
-  <p>The developer may update this Policy. Updated versions will be published on this page.</p>
+  <p>The developer may update this Privacy Policy. Updated versions will be published on this page.</p>
 
   <h2>9. Contact</h2>
   <p>📧 Email: <a href="mailto:cerfgamesstudio@gmail.com">cerfgamesstudio@gmail.com</a></p>
